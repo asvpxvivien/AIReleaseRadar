@@ -3,3 +3,7 @@ __pycache__/
 .venv/
 .env
 .DS_Store
+
+# Local AI assistant instructions (private)
+CLAUDE.md
+.claude/
