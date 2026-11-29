@@ -1,0 +1,28 @@
+[
+  { "name": "Claude Code", "repo": "anthropics/claude-code", "category": "Coding Agents", "enabled": true },
+  { "name": "OpenAI Codex CLI", "repo": "openai/codex", "category": "Coding Agents", "enabled": true, "tag_pattern": "^rust-v" },
+  { "name": "Gemini CLI", "repo": "google-gemini/gemini-cli", "category": "Coding Agents", "enabled": true },
+  { "name": "Cline", "repo": "cline/cline", "category": "Coding Agents", "enabled": true, "tag_pattern": "^v\\d" },
+  { "name": "Continue (VS Code)", "repo": "continuedev/continue", "category": "Coding Agents", "enabled": true, "tag_pattern": "-vscode$" },
+  { "name": "Aider", "repo": "Aider-AI/aider", "category": "Coding Agents", "enabled": true },
+
+  { "name": "Anthropic Python SDK", "repo": "anthropics/anthropic-sdk-python", "category": "AI SDKs", "enabled": true },
+  { "name": "Anthropic TypeScript SDK", "repo": "anthropics/anthropic-sdk-typescript", "category": "AI SDKs", "enabled": true, "tag_pattern": "^sdk-v" },
+  { "name": "OpenAI Python SDK", "repo": "openai/openai-python", "category": "AI SDKs", "enabled": true },
+  { "name": "OpenAI Node SDK", "repo": "openai/openai-node", "category": "AI SDKs", "enabled": true },
+  { "name": "Google Gen AI Python SDK", "repo": "googleapis/python-genai", "category": "AI SDKs", "enabled": true },
+  { "name": "Vercel AI SDK", "repo": "vercel/ai", "category": "AI SDKs", "enabled": true, "tag_pattern": "^ai@" },
+
+  { "name": "MCP Python SDK", "repo": "modelcontextprotocol/python-sdk", "category": "Agents & MCP", "enabled": true },
+  { "name": "MCP TypeScript SDK", "repo": "modelcontextprotocol/typescript-sdk", "category": "Agents & MCP", "enabled": true, "tag_pattern": "^v?\\d" },
+  { "name": "LangGraph", "repo": "langchain-ai/langgraph", "category": "Agents & MCP", "enabled": true, "tag_pattern": "^\\d" },
+  { "name": "OpenAI Agents SDK", "repo": "openai/openai-agents-python", "category": "Agents & MCP", "enabled": true },
+  { "name": "CrewAI", "repo": "crewAIInc/crewAI", "category": "Agents & MCP", "enabled": true },
+  { "name": "Pydantic AI", "repo": "pydantic/pydantic-ai", "category": "Agents & MCP", "enabled": true, "tag_pattern": "^v\\d" },
+
+  { "name": "Ollama", "repo": "ollama/ollama", "category": "Local & Open Models", "enabled": true },
+  { "name": "llama.cpp", "repo": "ggml-org/llama.cpp", "category": "Local & Open Models", "enabled": true, "latest_only": true },
+  { "name": "Transformers", "repo": "huggingface/transformers", "category": "Local & Open Models", "enabled": true },
+  { "name": "vLLM", "repo": "vllm-project/vllm", "category": "Local & Open Models", "enabled": true },
+  { "name": "MLX", "repo": "ml-explore/mlx", "category": "Local & Open Models", "enabled": true }
+]
