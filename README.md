@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Banner coming soon: <img src="assets/banner.svg" alt="AI Release Radar — Every new version of the AI tools developers use" width="100%"> -->
+<img src="assets/banner.svg" alt="AI Release Radar — Every release of the AI tools developers use: coding agents, AI SDKs, agents & MCP, local models" width="100%">
 
 # 📡 AI Release Radar
 
@@ -26,7 +26,6 @@ Tracked automatically from official GitHub releases. No hype, just versions.
 ## 📖 Table of Contents
 
 - [About](#-about)
-- [How It Works](#%EF%B8%8F-how-it-works)
 - [Latest Releases](#-latest-releases)
 - [Release Archive](#-release-archive)
 - [What We Track](#-what-we-track)
@@ -51,21 +50,14 @@ This repository does it for you:
 
 The goal is simple: **know what shipped this week in one glance, then jump straight to the release notes.**
 
-## ⚙️ How It Works
-
-1. The projects to follow are listed in [`sources/repos.json`](sources/repos.json).
-2. A [GitHub Actions workflow](.github/workflows/update-releases.yml) runs **twice a day** and asks the GitHub API for the recent releases of each project.
-3. A small [Python script](scripts/update_releases.py) (standard library only) skips drafts and pre-releases (alpha, beta, rc, nightly…), keeps only the relevant package in monorepos, and removes duplicates.
-4. The **Latest Releases** section below and the [release archive](archive/README.md) are regenerated, and a commit is pushed only if something changed.
-
-Want to run it yourself? `python scripts/update_releases.py` (set `GITHUB_TOKEN` for a higher API rate limit).
-
 ## 🚀 Latest Releases
 
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_🆕 = released in the last 7 days. Dates are UTC._
+_Last automatic update: 29 November 2026 · [Browse the full archive →](archive/README.md)_
+
+🆕 = released in the last 7 days.
 
 ### 🤖 Coding Agents
 
@@ -130,7 +122,7 @@ The full, always-current list lives in [`sources/repos.json`](sources/repos.json
 
 Some products publish release notes outside GitHub. These are the official pages to bookmark:
 
-- [Claude Code Documentation](https://docs.anthropic.com/en/docs/claude-code/overview): Anthropic's agentic coding tool
+- [Claude Code Documentation](https://code.claude.com/docs/en/overview): Anthropic's agentic coding tool
 - [Claude Code Changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): detailed changes for every version
 - [OpenAI Changelog](https://platform.openai.com/docs/changelog): OpenAI API updates
 - [Gemini API Changelog](https://ai.google.dev/gemini-api/docs/changelog): Google Gemini API updates
@@ -153,12 +145,6 @@ Contributions are welcome! If an important AI developer tool is missing, open an
 ```
 
 Available categories: `Coding Agents`, `AI SDKs`, `Agents & MCP`, `Local & Open Models`.
-
-Optional fields:
-
-- `"tag_pattern"`: a regular expression the release tag must match, useful for monorepos that release many packages (for example `"^ai@"` for the Vercel AI SDK).
-- `"include_prereleases"`: set to `true` to also track alpha, beta and release-candidate versions (default `false`).
-- `"latest_only"`: set to `true` to only read the release the maintainers marked as "Latest", for projects whose release list is flooded by automated builds (for example llama.cpp).
 
 Please make sure the project:
 

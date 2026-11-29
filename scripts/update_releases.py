@@ -152,7 +152,7 @@ def render_latest(projects: list[dict], releases: list[dict], now: datetime) -> 
             latest[release["repo"]] = release
 
     cutoff = (now - timedelta(days=NEW_DAYS)).strftime("%Y-%m-%d")
-    lines = [f"_🆕 = released in the last {NEW_DAYS} days. Dates are UTC._", ""]
+    lines = [f"🆕 = released in the last {NEW_DAYS} days.", ""]
 
     for category, emoji in CATEGORIES.items():
         rows = []
@@ -183,13 +183,25 @@ def render_latest(projects: list[dict], releases: list[dict], now: datetime) -> 
     return "\n".join(lines).rstrip() + "\n"
 
 
-def update_readme(section: str) -> bool:
+UPDATED_PREFIX = "_Last automatic update:"
+
+
+def update_readme(body: str, now: datetime) -> bool:
     text = README.read_text(encoding="utf-8")
     start = text.find(START_MARKER)
     end = text.find(END_MARKER)
     if start == -1 or end == -1 or end < start:
         raise SystemExit(f"README.md must contain {START_MARKER} and {END_MARKER}")
-    updated = text[: start + len(START_MARKER)] + "\n" + section + text[end:]
+
+    # Keep the previous date when the releases are unchanged, so no empty commit is made.
+    current = text[start + len(START_MARKER) : end].strip("\n")
+    first_line, _, rest = current.partition("\n")
+    if first_line.startswith(UPDATED_PREFIX) and rest.strip("\n") == body.strip("\n"):
+        return False
+
+    date = f"{now.day} {now.strftime('%B %Y')}"
+    header = f"{UPDATED_PREFIX} {date} · [Browse the full archive →](archive/README.md)_"
+    updated = text[: start + len(START_MARKER)] + "\n" + header + "\n\n" + body + text[end:]
     return write_text(README, updated)
 
 
@@ -269,7 +281,8 @@ def main() -> int:
     )
 
     changed = write_text(DATA, json.dumps(sorted(stored.values(), key=lambda r: (r["repo"], r["tag"])), indent=2, ensure_ascii=False) + "\n")
-    changed |= update_readme(render_latest(projects, releases, datetime.now(timezone.utc)))
+    now = datetime.now(timezone.utc)
+    changed |= update_readme(render_latest(projects, releases, now), now)
     for path, content in render_archive(projects, releases).items():
         changed |= write_text(path, content)
 
