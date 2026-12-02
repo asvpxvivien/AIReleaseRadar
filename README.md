@@ -86,9 +86,9 @@ _Last automatic update: 2 December 2026 · [Browse the full archive →](archive
 | Project | Version | Released |
 | --- | --- | --- |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.78.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0) 🆕 | 2026-12-02 |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.48`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48) 🆕 | 2026-12-02 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.2.25`](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) 🆕 | 2026-12-01 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.26.2`](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) 🆕 | 2026-12-01 |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.47`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47) 🆕 | 2026-11-30 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.4.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.4.0) | 2026-10-23 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 |
 
@@ -96,7 +96,7 @@ _Last automatic update: 2 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Transformers](https://github.com/huggingface/transformers) | [`v5.25.0`](https://github.com/huggingface/transformers/releases/tag/v5.25.0) 🆕 | 2026-12-01 |
+| [Transformers](https://github.com/huggingface/transformers) | [`v5.25.1`](https://github.com/huggingface/transformers/releases/tag/v5.25.1) 🆕 | 2026-12-02 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.1.0`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0) 🆕 | 2026-11-26 |
 | [Ollama](https://github.com/ollama/ollama) | [`v0.40.19`](https://github.com/ollama/ollama/releases/tag/v0.40.19) 🆕 | 2026-11-26 |
 | [MLX](https://github.com/ml-explore/mlx) | [`v0.32.5`](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) 🆕 | 2026-11-25 |

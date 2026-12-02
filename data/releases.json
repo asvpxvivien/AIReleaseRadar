@@ -1099,6 +1099,13 @@
     "published_at": "2026-11-30T13:42:56Z"
   },
   {
+    "repo": "crewAIInc/crewAI",
+    "tag": "1.15.48",
+    "version": "v1.15.48",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.48",
+    "published_at": "2026-12-02T17:27:14Z"
+  },
+  {
     "repo": "ggml-org/llama.cpp",
     "tag": "v1.1.0",
     "version": "v1.1.0",
@@ -1573,6 +1580,13 @@
     "version": "v5.25.0",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
     "published_at": "2026-12-01T18:05:19Z"
+  },
+  {
+    "repo": "huggingface/transformers",
+    "tag": "v5.25.1",
+    "version": "v5.25.1",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+    "published_at": "2026-12-02T17:30:34Z"
   },
   {
     "repo": "huggingface/transformers",
