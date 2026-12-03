@@ -763,6 +763,13 @@
     "published_at": "2026-12-01T22:12:28Z"
   },
   {
+    "repo": "anthropics/claude-code",
+    "tag": "v2.1.335",
+    "version": "v2.1.335",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+    "published_at": "2026-12-03T00:17:36Z"
+  },
+  {
     "repo": "cline/cline",
     "tag": "v4.1.23",
     "version": "v4.1.23",
