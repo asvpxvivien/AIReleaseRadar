@@ -379,6 +379,13 @@
   },
   {
     "repo": "anthropics/anthropic-sdk-python",
+    "tag": "v2.17.0",
+    "version": "v2.17.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+    "published_at": "2026-12-03T18:31:03Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-python",
     "tag": "v2.2.0",
     "version": "v2.2.0",
     "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.2.0",
@@ -481,6 +488,13 @@
     "version": "v1.16.0",
     "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.16.0",
     "published_at": "2026-12-01T16:39:20Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-typescript",
+    "tag": "sdk-v1.17.0",
+    "version": "v1.17.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
+    "published_at": "2026-12-03T18:30:56Z"
   },
   {
     "repo": "anthropics/anthropic-sdk-typescript",
