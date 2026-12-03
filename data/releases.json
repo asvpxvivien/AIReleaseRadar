@@ -784,6 +784,13 @@
     "published_at": "2026-12-03T00:17:36Z"
   },
   {
+    "repo": "anthropics/claude-code",
+    "tag": "v2.1.336",
+    "version": "v2.1.336",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+    "published_at": "2026-12-03T20:16:11Z"
+  },
+  {
     "repo": "cline/cline",
     "tag": "v4.1.23",
     "version": "v4.1.23",
@@ -3323,6 +3330,20 @@
     "version": "v7.0.188",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.188",
     "published_at": "2026-12-02T23:33:23Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.0.189",
+    "version": "v7.0.189",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.189",
+    "published_at": "2026-12-03T19:37:24Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.1.0",
+    "version": "v7.1.0",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.0",
+    "published_at": "2026-12-03T20:32:53Z"
   },
   {
     "repo": "vllm-project/vllm",

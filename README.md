@@ -63,7 +63,7 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.335`](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) 🆕 | 2026-12-03 |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.336`](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) 🆕 | 2026-12-03 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.173.0`](https://github.com/openai/codex/releases/tag/rust-v0.173.0) 🆕 | 2026-12-02 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.72.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) 🆕 | 2026-12-02 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) 🆕 | 2026-11-26 |
@@ -75,10 +75,10 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](archive
 | Project | Version | Released |
 | --- | --- | --- |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.69.0`](https://github.com/openai/openai-node/releases/tag/v7.69.0) 🆕 | 2026-12-03 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.0`](https://github.com/vercel/ai/releases/tag/ai%407.1.0) 🆕 | 2026-12-03 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.63.0`](https://github.com/openai/openai-python/releases/tag/v3.63.0) 🆕 | 2026-12-03 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.17.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0) 🆕 | 2026-12-03 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.17.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0) 🆕 | 2026-12-03 |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.0.188`](https://github.com/vercel/ai/releases/tag/ai%407.0.188) 🆕 | 2026-12-02 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.7.0`](https://github.com/googleapis/python-genai/releases/tag/v3.7.0) 🆕 | 2026-12-02 |
 
 ### 🔗 Agents & MCP
