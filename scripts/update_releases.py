@@ -34,15 +34,10 @@ ARCHIVE_DIR = ROOT / "archive"
 START_MARKER = "<!-- RELEASES-START -->"
 END_MARKER = "<!-- RELEASES-END -->"
 
-CATEGORIES = {
-    "Coding Agents": "🤖",
-    "AI SDKs": "🧰",
-    "Agents & MCP": "🔗",
-    "Local & Open Models": "🦙",
-}
+CATEGORIES = ["Coding Agents", "AI SDKs", "Agents & MCP", "Local & Open Models"]
 
 PER_PAGE = 30  # release bodies are large; 30 is enough to reach a stable version
-NEW_DAYS = 7  # releases newer than this get a 🆕 marker in the README
+NEW_DAYS = 7  # releases newer than this get a **new** marker in the README
 
 # Fallback for projects that publish pre-releases without GitHub's "pre-release" flag.
 PRERELEASE_TAG = re.compile(
@@ -152,16 +147,16 @@ def render_latest(projects: list[dict], releases: list[dict], now: datetime) -> 
             latest[release["repo"]] = release
 
     cutoff = (now - timedelta(days=NEW_DAYS)).strftime("%Y-%m-%d")
-    lines = [f"🆕 = released in the last {NEW_DAYS} days.", ""]
+    lines = [f"**new** = released in the last {NEW_DAYS} days.", ""]
 
-    for category, emoji in CATEGORIES.items():
+    for category in CATEGORIES:
         rows = []
         for project in projects:
             if project["category"] != category or project["repo"] not in latest:
                 continue
             release = latest[project["repo"]]
             date = release["published_at"][:10]
-            new = " 🆕" if date >= cutoff else ""
+            new = " **new**" if date >= cutoff else ""
             rows.append(
                 (
                     sort_key(release),
@@ -173,7 +168,7 @@ def render_latest(projects: list[dict], releases: list[dict], now: datetime) -> 
             continue
         rows.sort(key=lambda row: row[0], reverse=True)
         lines += [
-            f"### {emoji} {category}",
+            f"### {category}",
             "",
             "| Project | Version | Released |",
             "| --- | --- | --- |",
@@ -215,7 +210,7 @@ def render_archive(projects: list[dict], releases: list[dict]) -> dict[Path, str
 
     files: dict[Path, str] = {}
     index = [
-        "# 📚 Release Archive",
+        "# Release Archive",
         "",
         "Every release detected by [AI Release Radar](../README.md), organized by month.",
         "",
@@ -228,12 +223,12 @@ def render_archive(projects: list[dict], releases: list[dict]) -> dict[Path, str
         index.append(f"| [{label}]({month}.md) | {len(month_releases)} |")
 
         page = [f"# {label}", "", f"[← Back to the archive](README.md)", ""]
-        for category, emoji in CATEGORIES.items():
+        for category in CATEGORIES:
             items = [r for r in month_releases if categories.get(r["repo"]) == category]
             if not items:
                 continue
             items.sort(key=sort_key, reverse=True)
-            page += [f"## {emoji} {category}", "", "| Date | Project | Version |", "| --- | --- | --- |"]
+            page += [f"## {category}", "", "| Date | Project | Version |", "| --- | --- | --- |"]
             for release in items:
                 name = md_escape(names.get(release["repo"], release["repo"]))
                 page.append(
@@ -250,7 +245,7 @@ def render_archive(projects: list[dict], releases: list[dict]) -> dict[Path, str
 def main() -> int:
     token = os.environ.get("GITHUB_TOKEN")
     projects = [p for p in load_json(SOURCES, []) if p.get("enabled", True)]
-    unknown = {p["category"] for p in projects} - CATEGORIES.keys()
+    unknown = {p["category"] for p in projects} - set(CATEGORIES)
     if unknown:
         raise SystemExit(f"Unknown categories in {SOURCES.name}: {sorted(unknown)}")
 

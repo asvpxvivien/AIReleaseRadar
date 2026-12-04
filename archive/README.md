@@ -1,4 +1,4 @@
-# 📚 Release Archive
+# Release Archive
 
 Every release detected by [AI Release Radar](../README.md), organized by month.
 
