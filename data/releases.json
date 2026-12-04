@@ -1148,6 +1148,13 @@
     "published_at": "2026-11-26T09:16:47Z"
   },
   {
+    "repo": "ggml-org/llama.cpp",
+    "tag": "v1.1.1",
+    "version": "v1.1.1",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+    "published_at": "2026-12-04T08:21:49Z"
+  },
+  {
     "repo": "google-gemini/gemini-cli",
     "tag": "v0.66.0",
     "version": "v0.66.0",
