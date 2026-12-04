@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 3 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 4 December 2026 · [Browse the full archive →](archive/README.md)_
 
 🆕 = released in the last 7 days.
 
@@ -66,7 +66,7 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](archive
 | [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.336`](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) 🆕 | 2026-12-03 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.173.0`](https://github.com/openai/codex/releases/tag/rust-v0.173.0) 🆕 | 2026-12-02 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.72.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) 🆕 | 2026-12-02 |
-| [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) 🆕 | 2026-11-26 |
+| [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
 | [Aider](https://github.com/Aider-AI/aider) | [`v0.86.0`](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) | 2025-08-09 |
 
@@ -85,8 +85,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.49`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49) 🆕 | 2026-12-03 |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.78.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0) 🆕 | 2026-12-02 |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.48`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48) 🆕 | 2026-12-02 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.2.25`](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) 🆕 | 2026-12-01 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.26.2`](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) 🆕 | 2026-12-01 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.4.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.4.0) | 2026-10-23 |
@@ -97,8 +97,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](archive
 | Project | Version | Released |
 | --- | --- | --- |
 | [Transformers](https://github.com/huggingface/transformers) | [`v5.25.1`](https://github.com/huggingface/transformers/releases/tag/v5.25.1) 🆕 | 2026-12-02 |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.1.0`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0) 🆕 | 2026-11-26 |
-| [Ollama](https://github.com/ollama/ollama) | [`v0.40.19`](https://github.com/ollama/ollama/releases/tag/v0.40.19) 🆕 | 2026-11-26 |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.1.0`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0) | 2026-11-26 |
+| [Ollama](https://github.com/ollama/ollama) | [`v0.40.19`](https://github.com/ollama/ollama/releases/tag/v0.40.19) | 2026-11-26 |
 | [MLX](https://github.com/ml-explore/mlx) | [`v0.32.5`](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) | 2026-11-25 |
 | [vLLM](https://github.com/vllm-project/vllm) | [`v0.34.0`](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) | 2026-11-16 |
 <!-- RELEASES-END -->
