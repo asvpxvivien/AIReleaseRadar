@@ -63,8 +63,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.174.0`](https://github.com/openai/codex/releases/tag/rust-v0.174.0) 🆕 | 2026-12-04 |
 | [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.336`](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) 🆕 | 2026-12-03 |
-| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.173.0`](https://github.com/openai/codex/releases/tag/rust-v0.173.0) 🆕 | 2026-12-02 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.72.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) 🆕 | 2026-12-02 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
@@ -96,9 +96,9 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Transformers](https://github.com/huggingface/transformers) | [`v5.25.1`](https://github.com/huggingface/transformers/releases/tag/v5.25.1) 🆕 | 2026-12-02 |
+| [Transformers](https://github.com/huggingface/transformers) | [`v5.26.0`](https://github.com/huggingface/transformers/releases/tag/v5.26.0) 🆕 | 2026-12-04 |
+| [Ollama](https://github.com/ollama/ollama) | [`v0.40.20`](https://github.com/ollama/ollama/releases/tag/v0.40.20) 🆕 | 2026-11-28 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.1.0`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0) | 2026-11-26 |
-| [Ollama](https://github.com/ollama/ollama) | [`v0.40.19`](https://github.com/ollama/ollama/releases/tag/v0.40.19) | 2026-11-26 |
 | [MLX](https://github.com/ml-explore/mlx) | [`v0.32.5`](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) | 2026-11-25 |
 | [vLLM](https://github.com/vllm-project/vllm) | [`v0.34.0`](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) | 2026-11-16 |
 <!-- RELEASES-END -->

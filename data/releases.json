@@ -1632,6 +1632,13 @@
   },
   {
     "repo": "huggingface/transformers",
+    "tag": "v5.26.0",
+    "version": "v5.26.0",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+    "published_at": "2026-12-04T02:09:29Z"
+  },
+  {
+    "repo": "huggingface/transformers",
     "tag": "v5.8.1",
     "version": "v5.8.1",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.8.1",
@@ -2304,6 +2311,13 @@
   },
   {
     "repo": "ollama/ollama",
+    "tag": "v0.40.20",
+    "version": "v0.40.20",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+    "published_at": "2026-11-28T23:06:39Z"
+  },
+  {
+    "repo": "ollama/ollama",
     "tag": "v0.40.3",
     "version": "v0.40.3",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.3",
@@ -2385,6 +2399,13 @@
     "version": "v0.173.0",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
     "published_at": "2026-12-02T02:16:28Z"
+  },
+  {
+    "repo": "openai/codex",
+    "tag": "rust-v0.174.0",
+    "version": "v0.174.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+    "published_at": "2026-12-04T02:05:06Z"
   },
   {
     "repo": "openai/openai-agents-python",
