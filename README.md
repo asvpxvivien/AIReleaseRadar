@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 4 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 5 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -74,8 +74,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.1`](https://github.com/vercel/ai/releases/tag/ai%407.1.1) **new** | 2026-12-04 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.69.0`](https://github.com/openai/openai-node/releases/tag/v7.69.0) **new** | 2026-12-03 |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.0`](https://github.com/vercel/ai/releases/tag/ai%407.1.0) **new** | 2026-12-03 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.63.0`](https://github.com/openai/openai-python/releases/tag/v3.63.0) **new** | 2026-12-03 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.17.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0) **new** | 2026-12-03 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.17.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0) **new** | 2026-12-03 |
@@ -85,8 +85,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.49`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49) **new** | 2026-12-03 |
-| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.78.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0) **new** | 2026-12-02 |
+| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.79.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0) **new** | 2026-12-04 |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.50`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) **new** | 2026-12-04 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.2.25`](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) **new** | 2026-12-01 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.26.2`](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) **new** | 2026-12-01 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.4.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.4.0) | 2026-10-23 |

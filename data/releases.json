@@ -1148,6 +1148,13 @@
     "published_at": "2026-12-03T23:20:32Z"
   },
   {
+    "repo": "crewAIInc/crewAI",
+    "tag": "1.15.50",
+    "version": "v1.15.50",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50",
+    "published_at": "2026-12-04T22:04:00Z"
+  },
+  {
     "repo": "ggml-org/llama.cpp",
     "tag": "v1.1.0",
     "version": "v1.1.0",
@@ -3311,11 +3318,25 @@
     "published_at": "2026-12-02T16:07:21Z"
   },
   {
+    "repo": "pydantic/pydantic-ai",
+    "tag": "v2.79.0",
+    "version": "v2.79.0",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
+    "published_at": "2026-12-04T21:37:44Z"
+  },
+  {
     "repo": "vercel/ai",
     "tag": "ai@5.0.295",
     "version": "v5.0.295",
     "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.295",
     "published_at": "2026-11-30T18:58:32Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@5.0.296",
+    "version": "v5.0.296",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.296",
+    "published_at": "2026-12-04T22:04:04Z"
   },
   {
     "repo": "vercel/ai",
@@ -3344,6 +3365,13 @@
     "version": "v6.0.342",
     "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.342",
     "published_at": "2026-12-02T23:39:39Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@6.0.343",
+    "version": "v6.0.343",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.343",
+    "published_at": "2026-12-04T22:03:07Z"
   },
   {
     "repo": "vercel/ai",
@@ -3393,6 +3421,13 @@
     "version": "v7.1.0",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.0",
     "published_at": "2026-12-03T20:32:53Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.1.1",
+    "version": "v7.1.1",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.1",
+    "published_at": "2026-12-04T22:04:43Z"
   },
   {
     "repo": "vllm-project/vllm",
