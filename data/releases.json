@@ -1667,6 +1667,13 @@
   },
   {
     "repo": "huggingface/transformers",
+    "tag": "v5.27.0",
+    "version": "v5.27.0",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+    "published_at": "2026-12-07T17:05:26Z"
+  },
+  {
+    "repo": "huggingface/transformers",
     "tag": "v5.8.1",
     "version": "v5.8.1",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.8.1",
