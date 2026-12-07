@@ -1225,6 +1225,13 @@
     "published_at": "2026-12-02T05:40:47Z"
   },
   {
+    "repo": "google-gemini/gemini-cli",
+    "tag": "v0.72.1",
+    "version": "v0.72.1",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+    "published_at": "2026-12-07T09:17:40Z"
+  },
+  {
     "repo": "googleapis/python-genai",
     "tag": "v2.15.0",
     "version": "v2.15.0",
