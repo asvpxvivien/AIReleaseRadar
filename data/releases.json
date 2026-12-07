@@ -386,6 +386,13 @@
   },
   {
     "repo": "anthropics/anthropic-sdk-python",
+    "tag": "v2.18.0",
+    "version": "v2.18.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+    "published_at": "2026-12-07T18:36:26Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-python",
     "tag": "v2.2.0",
     "version": "v2.2.0",
     "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.2.0",
@@ -495,6 +502,13 @@
     "version": "v1.17.0",
     "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
     "published_at": "2026-12-03T18:30:56Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-typescript",
+    "tag": "sdk-v1.18.0",
+    "version": "v1.18.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+    "published_at": "2026-12-07T18:38:07Z"
   },
   {
     "repo": "anthropics/anthropic-sdk-typescript",
@@ -3148,6 +3162,13 @@
     "version": "v3.65.0",
     "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
     "published_at": "2026-12-05T04:19:10Z"
+  },
+  {
+    "repo": "openai/openai-python",
+    "tag": "v3.66.0",
+    "version": "v3.66.0",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+    "published_at": "2026-12-07T20:09:43Z"
   },
   {
     "repo": "pydantic/pydantic-ai",
