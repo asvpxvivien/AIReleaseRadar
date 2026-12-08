@@ -2219,6 +2219,13 @@
     "published_at": "2026-10-23T18:32:25Z"
   },
   {
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "tag": "v2.5.0",
+    "version": "v2.5.0",
+    "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
+    "published_at": "2026-12-08T15:44:59Z"
+  },
+  {
     "repo": "ollama/ollama",
     "tag": "v0.33.2",
     "version": "v0.33.2",

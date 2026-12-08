@@ -85,11 +85,11 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.5.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) **new** | 2026-12-08 |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.79.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0) **new** | 2026-12-04 |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.50`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) **new** | 2026-12-04 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.2.25`](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) **new** | 2026-12-01 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.26.2`](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) **new** | 2026-12-01 |
-| [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.4.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.4.0) | 2026-10-23 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 |
 
 ### Local & Open Models
