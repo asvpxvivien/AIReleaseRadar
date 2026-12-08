@@ -96,11 +96,11 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [vLLM](https://github.com/vllm-project/vllm) | [`v0.35.0`](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) **new** | 2026-12-08 |
 | [Transformers](https://github.com/huggingface/transformers) | [`v5.27.0`](https://github.com/huggingface/transformers/releases/tag/v5.27.0) **new** | 2026-12-07 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.1.1`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1) **new** | 2026-12-04 |
 | [Ollama](https://github.com/ollama/ollama) | [`v0.40.21`](https://github.com/ollama/ollama/releases/tag/v0.40.21) **new** | 2026-12-04 |
 | [MLX](https://github.com/ml-explore/mlx) | [`v0.32.5`](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) | 2026-11-25 |
-| [vLLM](https://github.com/vllm-project/vllm) | [`v0.34.0`](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) | 2026-11-16 |
 <!-- RELEASES-END -->
 
 ## Release Archive
