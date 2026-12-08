@@ -1470,6 +1470,13 @@
     "published_at": "2026-12-02T23:40:36Z"
   },
   {
+    "repo": "googleapis/python-genai",
+    "tag": "v3.8.0",
+    "version": "v3.8.0",
+    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.8.0",
+    "published_at": "2026-12-08T02:53:29Z"
+  },
+  {
     "repo": "huggingface/transformers",
     "tag": "v5.10.1",
     "version": "v5.10.1",
