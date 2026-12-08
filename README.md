@@ -74,12 +74,12 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.2`](https://github.com/vercel/ai/releases/tag/ai%407.1.2) **new** | 2026-12-08 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.8.0`](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) **new** | 2026-12-08 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.66.0`](https://github.com/openai/openai-python/releases/tag/v3.66.0) **new** | 2026-12-07 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.18.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0) **new** | 2026-12-07 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.18.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0) **new** | 2026-12-07 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.71.0`](https://github.com/openai/openai-node/releases/tag/v7.71.0) **new** | 2026-12-05 |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.1`](https://github.com/vercel/ai/releases/tag/ai%407.1.1) **new** | 2026-12-04 |
 
 ### Agents & MCP
 

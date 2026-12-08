@@ -4,7 +4,7 @@ Every release detected by [AI Release Radar](../README.md), organized by month.
 
 | Month | Releases |
 | --- | --- |
-| [December 2026](2026-12.md) | 53 |
+| [December 2026](2026-12.md) | 56 |
 | [November 2026](2026-11.md) | 155 |
 | [October 2026](2026-10.md) | 127 |
 | [September 2026](2026-09.md) | 40 |
