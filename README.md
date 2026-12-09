@@ -63,8 +63,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.341`](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) **new** | 2026-12-09 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.175.0`](https://github.com/openai/codex/releases/tag/rust-v0.175.0) **new** | 2026-12-09 |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.340`](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) **new** | 2026-12-08 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.73.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) **new** | 2026-12-08 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
@@ -74,11 +74,11 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.3`](https://github.com/vercel/ai/releases/tag/ai%407.1.3) **new** | 2026-12-09 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.4`](https://github.com/vercel/ai/releases/tag/ai%407.1.4) **new** | 2026-12-09 |
+| [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.19.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0) **new** | 2026-12-09 |
+| [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.19.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0) **new** | 2026-12-09 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.8.0`](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) **new** | 2026-12-08 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.66.0`](https://github.com/openai/openai-python/releases/tag/v3.66.0) **new** | 2026-12-07 |
-| [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.18.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0) **new** | 2026-12-07 |
-| [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.18.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0) **new** | 2026-12-07 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.71.0`](https://github.com/openai/openai-node/releases/tag/v7.71.0) **new** | 2026-12-05 |
 
 ### Agents & MCP
@@ -86,10 +86,10 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](archive
 | Project | Version | Released |
 | --- | --- | --- |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.80.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0) **new** | 2026-12-09 |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.27.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) **new** | 2026-12-09 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.5.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) **new** | 2026-12-08 |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.51`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51) **new** | 2026-12-08 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.0`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) **new** | 2026-12-08 |
-| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.26.2`](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) | 2026-12-01 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 |
 
 ### Local & Open Models
