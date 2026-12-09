@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 8 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 9 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -63,8 +63,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.339`](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) **new** | 2026-12-07 |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.72.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1) **new** | 2026-12-07 |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.340`](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) **new** | 2026-12-08 |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.73.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) **new** | 2026-12-08 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.174.0`](https://github.com/openai/codex/releases/tag/rust-v0.174.0) **new** | 2026-12-04 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
@@ -85,11 +85,11 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.80.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0) **new** | 2026-12-09 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.5.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) **new** | 2026-12-08 |
-| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.79.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0) **new** | 2026-12-04 |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.50`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) **new** | 2026-12-04 |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.2.25`](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) **new** | 2026-12-01 |
-| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.26.2`](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) **new** | 2026-12-01 |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.51`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51) **new** | 2026-12-08 |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.0`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) **new** | 2026-12-08 |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.26.2`](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) | 2026-12-01 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 |
 
 ### Local & Open Models
