@@ -63,9 +63,9 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.175.0`](https://github.com/openai/codex/releases/tag/rust-v0.175.0) **new** | 2026-12-09 |
 | [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.340`](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) **new** | 2026-12-08 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.73.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) **new** | 2026-12-08 |
-| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.174.0`](https://github.com/openai/codex/releases/tag/rust-v0.174.0) **new** | 2026-12-04 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
 | [Aider](https://github.com/Aider-AI/aider) | [`v0.86.0`](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) | 2025-08-09 |
@@ -74,7 +74,7 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](archive
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.2`](https://github.com/vercel/ai/releases/tag/ai%407.1.2) **new** | 2026-12-08 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.3`](https://github.com/vercel/ai/releases/tag/ai%407.1.3) **new** | 2026-12-09 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.8.0`](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) **new** | 2026-12-08 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.66.0`](https://github.com/openai/openai-python/releases/tag/v3.66.0) **new** | 2026-12-07 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.18.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0) **new** | 2026-12-07 |
