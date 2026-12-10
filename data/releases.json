@@ -1519,6 +1519,13 @@
     "published_at": "2026-12-08T02:53:29Z"
   },
   {
+    "repo": "googleapis/python-genai",
+    "tag": "v3.9.0",
+    "version": "v3.9.0",
+    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
+    "published_at": "2026-12-09T23:41:53Z"
+  },
+  {
     "repo": "huggingface/transformers",
     "tag": "v5.10.1",
     "version": "v5.10.1",
@@ -2987,6 +2994,13 @@
     "version": "v7.71.0",
     "url": "https://github.com/openai/openai-node/releases/tag/v7.71.0",
     "published_at": "2026-12-05T04:19:34Z"
+  },
+  {
+    "repo": "openai/openai-node",
+    "tag": "v7.72.0",
+    "version": "v7.72.0",
+    "url": "https://github.com/openai/openai-node/releases/tag/v7.72.0",
+    "published_at": "2026-12-09T22:20:14Z"
   },
   {
     "repo": "openai/openai-python",
