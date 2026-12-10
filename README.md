@@ -74,18 +74,18 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.20.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) **new** | 2026-12-10 |
+| [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.20.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0) **new** | 2026-12-10 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.72.0`](https://github.com/openai/openai-node/releases/tag/v7.72.0) **new** | 2026-12-09 |
 | [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.4`](https://github.com/vercel/ai/releases/tag/ai%407.1.4) **new** | 2026-12-09 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.9.0`](https://github.com/googleapis/python-genai/releases/tag/v3.9.0) **new** | 2026-12-09 |
-| [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.19.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0) **new** | 2026-12-09 |
-| [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.19.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0) **new** | 2026-12-09 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.66.0`](https://github.com/openai/openai-python/releases/tag/v3.66.0) **new** | 2026-12-07 |
 
 ### Agents & MCP
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.1`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.1) **new** | 2026-12-10 |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.2`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.2) **new** | 2026-12-10 |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.80.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0) **new** | 2026-12-09 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.27.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) **new** | 2026-12-09 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.5.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) **new** | 2026-12-08 |
