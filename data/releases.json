@@ -868,6 +868,13 @@
     "published_at": "2026-12-10T22:04:55Z"
   },
   {
+    "repo": "anthropics/claude-code",
+    "tag": "v2.1.346",
+    "version": "v2.1.346",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+    "published_at": "2026-12-11T19:54:56Z"
+  },
+  {
     "repo": "cline/cline",
     "tag": "v4.1.23",
     "version": "v4.1.23",
@@ -1230,6 +1237,13 @@
     "version": "v1.15.51",
     "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
     "published_at": "2026-12-08T22:39:36Z"
+  },
+  {
+    "repo": "crewAIInc/crewAI",
+    "tag": "1.15.52",
+    "version": "v1.15.52",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
+    "published_at": "2026-12-11T18:52:28Z"
   },
   {
     "repo": "ggml-org/llama.cpp",
@@ -3073,6 +3087,13 @@
     "published_at": "2026-12-09T22:20:14Z"
   },
   {
+    "repo": "openai/openai-node",
+    "tag": "v7.73.0",
+    "version": "v7.73.0",
+    "url": "https://github.com/openai/openai-node/releases/tag/v7.73.0",
+    "published_at": "2026-12-11T19:44:19Z"
+  },
+  {
     "repo": "openai/openai-python",
     "tag": "v3.35.0",
     "version": "v3.35.0",
@@ -3339,6 +3360,13 @@
     "published_at": "2026-12-07T20:09:43Z"
   },
   {
+    "repo": "openai/openai-python",
+    "tag": "v3.67.0",
+    "version": "v3.67.0",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+    "published_at": "2026-12-11T19:46:27Z"
+  },
+  {
     "repo": "pydantic/pydantic-ai",
     "tag": "v1.107.10",
     "version": "v1.107.10",
@@ -3568,6 +3596,13 @@
     "version": "v2.80.0",
     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
     "published_at": "2026-12-09T00:06:06Z"
+  },
+  {
+    "repo": "pydantic/pydantic-ai",
+    "tag": "v2.81.0",
+    "version": "v2.81.0",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0",
+    "published_at": "2026-12-11T18:51:02Z"
   },
   {
     "repo": "vercel/ai",
