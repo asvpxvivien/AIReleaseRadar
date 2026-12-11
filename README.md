@@ -63,7 +63,7 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.177.0`](https://github.com/openai/codex/releases/tag/rust-v0.177.0) **new** | 2026-12-11 |
+| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.177.1`](https://github.com/openai/codex/releases/tag/rust-v0.177.1) **new** | 2026-12-11 |
 | [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.345`](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) **new** | 2026-12-10 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.73.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) **new** | 2026-12-08 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |

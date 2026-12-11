@@ -2584,10 +2584,24 @@
   },
   {
     "repo": "openai/codex",
+    "tag": "rust-v0.176.1",
+    "version": "v0.176.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+    "published_at": "2026-12-11T04:46:14Z"
+  },
+  {
+    "repo": "openai/codex",
     "tag": "rust-v0.177.0",
     "version": "v0.177.0",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
     "published_at": "2026-12-11T00:32:06Z"
+  },
+  {
+    "repo": "openai/codex",
+    "tag": "rust-v0.177.1",
+    "version": "v0.177.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+    "published_at": "2026-12-11T05:52:49Z"
   },
   {
     "repo": "openai/openai-agents-python",
