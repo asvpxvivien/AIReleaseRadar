@@ -63,8 +63,8 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.177.0`](https://github.com/openai/codex/releases/tag/rust-v0.177.0) **new** | 2026-12-11 |
 | [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.345`](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) **new** | 2026-12-10 |
-| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.175.0`](https://github.com/openai/codex/releases/tag/rust-v0.175.0) **new** | 2026-12-09 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.73.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) **new** | 2026-12-08 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
@@ -74,7 +74,7 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v5.0.298`](https://github.com/vercel/ai/releases/tag/ai%405.0.298) **new** | 2026-12-10 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v6.0.346`](https://github.com/vercel/ai/releases/tag/ai%406.0.346) **new** | 2026-12-11 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.20.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) **new** | 2026-12-10 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.20.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0) **new** | 2026-12-10 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.72.0`](https://github.com/openai/openai-node/releases/tag/v7.72.0) **new** | 2026-12-09 |
