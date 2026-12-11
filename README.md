@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 10 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 11 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -63,7 +63,7 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.341`](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) **new** | 2026-12-09 |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.345`](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) **new** | 2026-12-10 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.175.0`](https://github.com/openai/codex/releases/tag/rust-v0.175.0) **new** | 2026-12-09 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.73.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) **new** | 2026-12-08 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
@@ -74,10 +74,10 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v5.0.298`](https://github.com/vercel/ai/releases/tag/ai%405.0.298) **new** | 2026-12-10 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.20.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) **new** | 2026-12-10 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.20.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0) **new** | 2026-12-10 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.72.0`](https://github.com/openai/openai-node/releases/tag/v7.72.0) **new** | 2026-12-09 |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.4`](https://github.com/vercel/ai/releases/tag/ai%407.1.4) **new** | 2026-12-09 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.9.0`](https://github.com/googleapis/python-genai/releases/tag/v3.9.0) **new** | 2026-12-09 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.66.0`](https://github.com/openai/openai-python/releases/tag/v3.66.0) **new** | 2026-12-07 |
 

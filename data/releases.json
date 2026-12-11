@@ -861,6 +861,13 @@
     "published_at": "2026-12-09T20:25:55Z"
   },
   {
+    "repo": "anthropics/claude-code",
+    "tag": "v2.1.345",
+    "version": "v2.1.345",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+    "published_at": "2026-12-10T22:04:55Z"
+  },
+  {
     "repo": "cline/cline",
     "tag": "v4.1.23",
     "version": "v4.1.23",
@@ -3547,6 +3554,13 @@
     "version": "v5.0.297",
     "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.297",
     "published_at": "2026-12-08T19:55:14Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@5.0.298",
+    "version": "v5.0.298",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.298",
+    "published_at": "2026-12-10T21:50:57Z"
   },
   {
     "repo": "vercel/ai",
