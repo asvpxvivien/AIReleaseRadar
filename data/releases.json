@@ -2632,6 +2632,13 @@
     "published_at": "2026-12-11T05:52:49Z"
   },
   {
+    "repo": "openai/codex",
+    "tag": "rust-v0.177.3",
+    "version": "v0.177.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+    "published_at": "2026-12-11T23:26:08Z"
+  },
+  {
     "repo": "openai/openai-agents-python",
     "tag": "v0.17.5",
     "version": "v0.17.5",
