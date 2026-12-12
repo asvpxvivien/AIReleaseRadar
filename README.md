@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 11 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 12 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -99,7 +99,7 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](archiv
 | [Transformers](https://github.com/huggingface/transformers) | [`v5.27.1`](https://github.com/huggingface/transformers/releases/tag/v5.27.1) **new** | 2026-12-11 |
 | [vLLM](https://github.com/vllm-project/vllm) | [`v0.35.0`](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) **new** | 2026-12-08 |
 | [Ollama](https://github.com/ollama/ollama) | [`v0.40.22`](https://github.com/ollama/ollama/releases/tag/v0.40.22) **new** | 2026-12-05 |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.1.1`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1) **new** | 2026-12-04 |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.1.1`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1) | 2026-12-04 |
 | [MLX](https://github.com/ml-explore/mlx) | [`v0.32.5`](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) | 2026-11-25 |
 <!-- RELEASES-END -->
 
