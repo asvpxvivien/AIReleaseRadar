@@ -414,6 +414,13 @@
   },
   {
     "repo": "anthropics/anthropic-sdk-python",
+    "tag": "v2.21.0",
+    "version": "v2.21.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+    "published_at": "2026-12-14T20:12:18Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-python",
     "tag": "v2.3.0",
     "version": "v2.3.0",
     "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.3.0",
@@ -544,6 +551,13 @@
     "version": "v1.20.0",
     "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0",
     "published_at": "2026-12-10T18:11:12Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-typescript",
+    "tag": "sdk-v1.21.0",
+    "version": "v1.21.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
+    "published_at": "2026-12-14T20:12:50Z"
   },
   {
     "repo": "anthropics/anthropic-sdk-typescript",
@@ -873,6 +887,13 @@
     "version": "v2.1.346",
     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
     "published_at": "2026-12-11T19:54:56Z"
+  },
+  {
+    "repo": "anthropics/claude-code",
+    "tag": "v2.1.347",
+    "version": "v2.1.347",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "published_at": "2026-12-14T19:55:28Z"
   },
   {
     "repo": "cline/cline",

@@ -63,8 +63,8 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.347`](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) **new** | 2026-12-14 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.177.4`](https://github.com/openai/codex/releases/tag/rust-v0.177.4) **new** | 2026-12-12 |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.346`](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) **new** | 2026-12-11 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.73.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) **new** | 2026-12-08 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
@@ -75,10 +75,10 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](archiv
 | Project | Version | Released |
 | --- | --- | --- |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.69.0`](https://github.com/openai/openai-python/releases/tag/v3.69.0) **new** | 2026-12-14 |
+| [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.21.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0) **new** | 2026-12-14 |
+| [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.21.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0) **new** | 2026-12-14 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.74.0`](https://github.com/openai/openai-node/releases/tag/v7.74.0) **new** | 2026-12-12 |
 | [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.5`](https://github.com/vercel/ai/releases/tag/ai%407.1.5) **new** | 2026-12-12 |
-| [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.20.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) **new** | 2026-12-10 |
-| [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.20.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0) **new** | 2026-12-10 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.9.0`](https://github.com/googleapis/python-genai/releases/tag/v3.9.0) **new** | 2026-12-09 |
 
 ### Agents & MCP
