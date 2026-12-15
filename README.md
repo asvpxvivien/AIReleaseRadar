@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 14 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 15 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -74,10 +74,10 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.69.0`](https://github.com/openai/openai-python/releases/tag/v3.69.0) **new** | 2026-12-14 |
+| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.74.1`](https://github.com/openai/openai-node/releases/tag/v7.74.1) **new** | 2026-12-14 |
+| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.69.1`](https://github.com/openai/openai-python/releases/tag/v3.69.1) **new** | 2026-12-14 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.21.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0) **new** | 2026-12-14 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.21.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0) **new** | 2026-12-14 |
-| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.74.0`](https://github.com/openai/openai-node/releases/tag/v7.74.0) **new** | 2026-12-12 |
 | [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.5`](https://github.com/vercel/ai/releases/tag/ai%407.1.5) **new** | 2026-12-12 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.9.0`](https://github.com/googleapis/python-genai/releases/tag/v3.9.0) **new** | 2026-12-09 |
 

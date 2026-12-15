@@ -3143,6 +3143,13 @@
     "published_at": "2026-12-12T04:27:41Z"
   },
   {
+    "repo": "openai/openai-node",
+    "tag": "v7.74.1",
+    "version": "v7.74.1",
+    "url": "https://github.com/openai/openai-node/releases/tag/v7.74.1",
+    "published_at": "2026-12-14T22:07:57Z"
+  },
+  {
     "repo": "openai/openai-python",
     "tag": "v3.35.0",
     "version": "v3.35.0",
@@ -3428,6 +3435,13 @@
     "version": "v3.69.0",
     "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
     "published_at": "2026-12-14T15:30:50Z"
+  },
+  {
+    "repo": "openai/openai-python",
+    "tag": "v3.69.1",
+    "version": "v3.69.1",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
+    "published_at": "2026-12-14T22:08:00Z"
   },
   {
     "repo": "pydantic/pydantic-ai",
