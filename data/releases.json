@@ -896,6 +896,13 @@
     "published_at": "2026-12-14T19:55:28Z"
   },
   {
+    "repo": "anthropics/claude-code",
+    "tag": "v2.1.348",
+    "version": "v2.1.348",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+    "published_at": "2026-12-15T20:07:02Z"
+  },
+  {
     "repo": "cline/cline",
     "tag": "v4.1.23",
     "version": "v4.1.23",
@@ -1351,6 +1358,13 @@
     "published_at": "2026-12-08T22:45:44Z"
   },
   {
+    "repo": "google-gemini/gemini-cli",
+    "tag": "v0.74.0",
+    "version": "v0.74.0",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+    "published_at": "2026-12-15T21:16:30Z"
+  },
+  {
     "repo": "googleapis/python-genai",
     "tag": "v2.15.0",
     "version": "v2.15.0",
@@ -1517,6 +1531,13 @@
     "version": "v3.1.0",
     "url": "https://github.com/googleapis/python-genai/releases/tag/v3.1.0",
     "published_at": "2026-11-10T20:13:56Z"
+  },
+  {
+    "repo": "googleapis/python-genai",
+    "tag": "v3.10.0",
+    "version": "v3.10.0",
+    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.10.0",
+    "published_at": "2026-12-15T20:16:26Z"
   },
   {
     "repo": "googleapis/python-genai",
@@ -3862,6 +3883,13 @@
     "version": "v7.1.5",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.5",
     "published_at": "2026-12-12T02:57:14Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.1.6",
+    "version": "v7.1.6",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.6",
+    "published_at": "2026-12-15T18:47:22Z"
   },
   {
     "repo": "vllm-project/vllm",
