@@ -421,6 +421,13 @@
   },
   {
     "repo": "anthropics/anthropic-sdk-python",
+    "tag": "v2.22.0",
+    "version": "v2.22.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+    "published_at": "2026-12-16T16:42:17Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-python",
     "tag": "v2.3.0",
     "version": "v2.3.0",
     "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.3.0",
@@ -558,6 +565,13 @@
     "version": "v1.21.0",
     "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
     "published_at": "2026-12-14T20:12:50Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-typescript",
+    "tag": "sdk-v1.22.0",
+    "version": "v1.22.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
+    "published_at": "2026-12-16T16:43:51Z"
   },
   {
     "repo": "anthropics/anthropic-sdk-typescript",
@@ -1545,6 +1559,13 @@
     "version": "v3.10.0",
     "url": "https://github.com/googleapis/python-genai/releases/tag/v3.10.0",
     "published_at": "2026-12-15T20:16:26Z"
+  },
+  {
+    "repo": "googleapis/python-genai",
+    "tag": "v3.11.0",
+    "version": "v3.11.0",
+    "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.0",
+    "published_at": "2026-12-16T17:06:52Z"
   },
   {
     "repo": "googleapis/python-genai",
@@ -3953,6 +3974,13 @@
     "version": "v7.1.7",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.7",
     "published_at": "2026-12-15T23:27:31Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.1.8",
+    "version": "v7.1.8",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.8",
+    "published_at": "2026-12-16T15:58:17Z"
   },
   {
     "repo": "vllm-project/vllm",
