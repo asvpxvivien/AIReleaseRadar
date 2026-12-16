@@ -74,8 +74,8 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.75.0`](https://github.com/openai/openai-node/releases/tag/v7.75.0) **new** | 2026-12-16 |
-| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.70.0`](https://github.com/openai/openai-python/releases/tag/v3.70.0) **new** | 2026-12-16 |
+| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.76.0`](https://github.com/openai/openai-node/releases/tag/v7.76.0) **new** | 2026-12-16 |
+| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.71.0`](https://github.com/openai/openai-python/releases/tag/v3.71.0) **new** | 2026-12-16 |
 | [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.7`](https://github.com/vercel/ai/releases/tag/ai%407.1.7) **new** | 2026-12-15 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.10.0`](https://github.com/googleapis/python-genai/releases/tag/v3.10.0) **new** | 2026-12-15 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.21.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0) **new** | 2026-12-14 |
