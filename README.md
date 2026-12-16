@@ -63,10 +63,10 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.348`](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) **new** | 2026-12-15 |
+| [Cline](https://github.com/cline/cline) | [`v4.1.29`](https://github.com/cline/cline/releases/tag/v4.1.29) **new** | 2026-12-16 |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.349`](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) **new** | 2026-12-16 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.178.0`](https://github.com/openai/codex/releases/tag/rust-v0.178.0) **new** | 2026-12-15 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.74.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0) **new** | 2026-12-15 |
-| [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
 | [Aider](https://github.com/Aider-AI/aider) | [`v0.86.0`](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) | 2025-08-09 |
 
@@ -85,7 +85,7 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.3`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.3) **new** | 2026-12-12 |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.4`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) **new** | 2026-12-16 |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.81.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0) **new** | 2026-12-11 |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.52`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) **new** | 2026-12-11 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.27.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) **new** | 2026-12-09 |
