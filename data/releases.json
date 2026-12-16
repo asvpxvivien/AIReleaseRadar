@@ -2695,6 +2695,13 @@
     "published_at": "2026-12-12T21:59:07Z"
   },
   {
+    "repo": "openai/codex",
+    "tag": "rust-v0.178.0",
+    "version": "v0.178.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+    "published_at": "2026-12-15T22:13:51Z"
+  },
+  {
     "repo": "openai/openai-agents-python",
     "tag": "v0.17.5",
     "version": "v0.17.5",
@@ -3739,6 +3746,13 @@
   },
   {
     "repo": "vercel/ai",
+    "tag": "ai@5.0.300",
+    "version": "v5.0.300",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.300",
+    "published_at": "2026-12-15T23:26:40Z"
+  },
+  {
+    "repo": "vercel/ai",
     "tag": "ai@6.0.339",
     "version": "v6.0.339",
     "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.339",
@@ -3799,6 +3813,13 @@
     "version": "v6.0.347",
     "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.347",
     "published_at": "2026-12-12T02:54:57Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@6.0.348",
+    "version": "v6.0.348",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.348",
+    "published_at": "2026-12-15T23:26:18Z"
   },
   {
     "repo": "vercel/ai",
@@ -3890,6 +3911,13 @@
     "version": "v7.1.6",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.6",
     "published_at": "2026-12-15T18:47:22Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.1.7",
+    "version": "v7.1.7",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.7",
+    "published_at": "2026-12-15T23:27:31Z"
   },
   {
     "repo": "vllm-project/vllm",

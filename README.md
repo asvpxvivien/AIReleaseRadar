@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 15 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 16 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -64,8 +64,8 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](archiv
 | Project | Version | Released |
 | --- | --- | --- |
 | [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.348`](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) **new** | 2026-12-15 |
+| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.178.0`](https://github.com/openai/codex/releases/tag/rust-v0.178.0) **new** | 2026-12-15 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.74.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0) **new** | 2026-12-15 |
-| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.177.4`](https://github.com/openai/codex/releases/tag/rust-v0.177.4) **new** | 2026-12-12 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.28`](https://github.com/cline/cline/releases/tag/v4.1.28) | 2026-11-26 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
 | [Aider](https://github.com/Aider-AI/aider) | [`v0.86.0`](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) | 2025-08-09 |
@@ -74,7 +74,7 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.6`](https://github.com/vercel/ai/releases/tag/ai%407.1.6) **new** | 2026-12-15 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.7`](https://github.com/vercel/ai/releases/tag/ai%407.1.7) **new** | 2026-12-15 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.10.0`](https://github.com/googleapis/python-genai/releases/tag/v3.10.0) **new** | 2026-12-15 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.74.1`](https://github.com/openai/openai-node/releases/tag/v7.74.1) **new** | 2026-12-14 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.69.1`](https://github.com/openai/openai-python/releases/tag/v3.69.1) **new** | 2026-12-14 |
@@ -89,7 +89,7 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](archiv
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.81.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0) **new** | 2026-12-11 |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.52`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) **new** | 2026-12-11 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.27.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) **new** | 2026-12-09 |
-| [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.5.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) **new** | 2026-12-08 |
+| [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.5.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) | 2026-12-08 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 |
 
 ### Local & Open Models
@@ -97,7 +97,7 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](archiv
 | Project | Version | Released |
 | --- | --- | --- |
 | [Transformers](https://github.com/huggingface/transformers) | [`v5.27.1`](https://github.com/huggingface/transformers/releases/tag/v5.27.1) **new** | 2026-12-11 |
-| [vLLM](https://github.com/vllm-project/vllm) | [`v0.35.0`](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) **new** | 2026-12-08 |
+| [vLLM](https://github.com/vllm-project/vllm) | [`v0.35.0`](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | 2026-12-08 |
 | [Ollama](https://github.com/ollama/ollama) | [`v0.40.22`](https://github.com/ollama/ollama/releases/tag/v0.40.22) | 2026-12-05 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.1.1`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1) | 2026-12-04 |
 | [MLX](https://github.com/ml-explore/mlx) | [`v0.32.5`](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) | 2026-11-25 |
