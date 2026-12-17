@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 16 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 17 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -64,7 +64,7 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](archiv
 | Project | Version | Released |
 | --- | --- | --- |
 | [Cline](https://github.com/cline/cline) | [`v4.1.30`](https://github.com/cline/cline/releases/tag/v4.1.30) **new** | 2026-12-16 |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.350`](https://github.com/anthropics/claude-code/releases/tag/v2.1.350) **new** | 2026-12-16 |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.351`](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) **new** | 2026-12-16 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.178.0`](https://github.com/openai/codex/releases/tag/rust-v0.178.0) **new** | 2026-12-15 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.74.0`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0) **new** | 2026-12-15 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
@@ -74,10 +74,10 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.76.0`](https://github.com/openai/openai-node/releases/tag/v7.76.0) **new** | 2026-12-16 |
+| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.77.0`](https://github.com/openai/openai-node/releases/tag/v7.77.0) **new** | 2026-12-16 |
 | [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.9`](https://github.com/vercel/ai/releases/tag/ai%407.1.9) **new** | 2026-12-16 |
-| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.71.0`](https://github.com/openai/openai-python/releases/tag/v3.71.0) **new** | 2026-12-16 |
-| [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.11.0`](https://github.com/googleapis/python-genai/releases/tag/v3.11.0) **new** | 2026-12-16 |
+| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.72.0`](https://github.com/openai/openai-python/releases/tag/v3.72.0) **new** | 2026-12-16 |
+| [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.11.1`](https://github.com/googleapis/python-genai/releases/tag/v3.11.1) **new** | 2026-12-16 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.22.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0) **new** | 2026-12-16 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.22.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0) **new** | 2026-12-16 |
 
@@ -85,10 +85,10 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.82.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0) **new** | 2026-12-16 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.4`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) **new** | 2026-12-16 |
-| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.81.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0) **new** | 2026-12-11 |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.52`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) **new** | 2026-12-11 |
-| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.27.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) **new** | 2026-12-09 |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.27.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) | 2026-12-09 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.5.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) | 2026-12-08 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 |
 
