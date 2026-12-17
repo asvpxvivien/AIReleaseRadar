@@ -74,7 +74,7 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.10`](https://github.com/vercel/ai/releases/tag/ai%407.1.10) **new** | 2026-12-17 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.11`](https://github.com/vercel/ai/releases/tag/ai%407.1.11) **new** | 2026-12-17 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.77.0`](https://github.com/openai/openai-node/releases/tag/v7.77.0) **new** | 2026-12-16 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.72.0`](https://github.com/openai/openai-python/releases/tag/v3.72.0) **new** | 2026-12-16 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.11.1`](https://github.com/googleapis/python-genai/releases/tag/v3.11.1) **new** | 2026-12-16 |
