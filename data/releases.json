@@ -3956,6 +3956,13 @@
   },
   {
     "repo": "vercel/ai",
+    "tag": "ai@6.0.349",
+    "version": "v6.0.349",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.349",
+    "published_at": "2026-12-17T05:04:22Z"
+  },
+  {
+    "repo": "vercel/ai",
     "tag": "ai@7.0.184",
     "version": "v7.0.184",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.184",
@@ -4009,6 +4016,13 @@
     "version": "v7.1.1",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.1",
     "published_at": "2026-12-04T22:04:43Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.1.10",
+    "version": "v7.1.10",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.10",
+    "published_at": "2026-12-17T04:59:40Z"
   },
   {
     "repo": "vercel/ai",
