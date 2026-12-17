@@ -2640,6 +2640,13 @@
   },
   {
     "repo": "ollama/ollama",
+    "tag": "v0.40.23",
+    "version": "v0.40.23",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+    "published_at": "2026-12-14T20:48:44Z"
+  },
+  {
+    "repo": "ollama/ollama",
     "tag": "v0.40.3",
     "version": "v0.40.3",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.3",
