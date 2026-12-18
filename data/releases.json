@@ -2814,6 +2814,13 @@
     "published_at": "2026-12-15T22:13:51Z"
   },
   {
+    "repo": "openai/codex",
+    "tag": "rust-v0.179.0",
+    "version": "v0.179.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+    "published_at": "2026-12-17T22:51:58Z"
+  },
+  {
     "repo": "openai/openai-agents-python",
     "tag": "v0.17.5",
     "version": "v0.17.5",
@@ -4086,6 +4093,13 @@
     "version": "v7.1.13",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.13",
     "published_at": "2026-12-17T18:55:51Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.1.14",
+    "version": "v7.1.14",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.14",
+    "published_at": "2026-12-17T22:59:03Z"
   },
   {
     "repo": "vercel/ai",
