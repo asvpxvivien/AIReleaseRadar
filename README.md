@@ -76,7 +76,7 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](archiv
 | --- | --- | --- |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.79.0`](https://github.com/openai/openai-node/releases/tag/v7.79.0) **new** | 2026-12-18 |
 | [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.15`](https://github.com/vercel/ai/releases/tag/ai%407.1.15) **new** | 2026-12-18 |
-| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.74.0`](https://github.com/openai/openai-python/releases/tag/v3.74.0) **new** | 2026-12-18 |
+| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.74.1`](https://github.com/openai/openai-python/releases/tag/v3.74.1) **new** | 2026-12-18 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.12.0`](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) **new** | 2026-12-18 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.23.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0) **new** | 2026-12-18 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.23.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0) **new** | 2026-12-18 |

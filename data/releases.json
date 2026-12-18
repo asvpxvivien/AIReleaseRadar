@@ -3724,6 +3724,13 @@
     "published_at": "2026-12-18T17:09:18Z"
   },
   {
+    "repo": "openai/openai-python",
+    "tag": "v3.74.1",
+    "version": "v3.74.1",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+    "published_at": "2026-12-18T21:48:54Z"
+  },
+  {
     "repo": "pydantic/pydantic-ai",
     "tag": "v1.107.10",
     "version": "v1.107.10",
