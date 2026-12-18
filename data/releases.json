@@ -2247,6 +2247,13 @@
     "published_at": "2026-11-25T07:24:28Z"
   },
   {
+    "repo": "ml-explore/mlx",
+    "tag": "v0.33.0",
+    "version": "v0.33.0",
+    "url": "https://github.com/ml-explore/mlx/releases/tag/v0.33.0",
+    "published_at": "2026-12-18T07:28:54Z"
+  },
+  {
     "repo": "modelcontextprotocol/python-sdk",
     "tag": "v1.21.1",
     "version": "v1.21.1",
@@ -2672,6 +2679,13 @@
     "version": "v0.40.23",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
     "published_at": "2026-12-14T20:48:44Z"
+  },
+  {
+    "repo": "ollama/ollama",
+    "tag": "v0.40.24",
+    "version": "v0.40.24",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+    "published_at": "2026-12-17T22:05:01Z"
   },
   {
     "repo": "ollama/ollama",
