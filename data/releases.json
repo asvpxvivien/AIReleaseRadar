@@ -1330,6 +1330,13 @@
     "published_at": "2026-12-11T18:52:28Z"
   },
   {
+    "repo": "crewAIInc/crewAI",
+    "tag": "1.15.53",
+    "version": "v1.15.53",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.53",
+    "published_at": "2026-12-18T18:13:58Z"
+  },
+  {
     "repo": "ggml-org/llama.cpp",
     "tag": "v1.1.0",
     "version": "v1.1.0",
