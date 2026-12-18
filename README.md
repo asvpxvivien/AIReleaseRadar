@@ -74,10 +74,10 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.78.0`](https://github.com/openai/openai-node/releases/tag/v7.78.0) **new** | 2026-12-18 |
-| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.73.0`](https://github.com/openai/openai-python/releases/tag/v3.73.0) **new** | 2026-12-18 |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.14`](https://github.com/vercel/ai/releases/tag/ai%407.1.14) **new** | 2026-12-17 |
-| [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.11.1`](https://github.com/googleapis/python-genai/releases/tag/v3.11.1) **new** | 2026-12-16 |
+| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.79.0`](https://github.com/openai/openai-node/releases/tag/v7.79.0) **new** | 2026-12-18 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.15`](https://github.com/vercel/ai/releases/tag/ai%407.1.15) **new** | 2026-12-18 |
+| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.74.0`](https://github.com/openai/openai-python/releases/tag/v3.74.0) **new** | 2026-12-18 |
+| [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.12.0`](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) **new** | 2026-12-18 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.22.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0) **new** | 2026-12-16 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.22.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0) **new** | 2026-12-16 |
 
@@ -85,11 +85,11 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.5`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) **new** | 2026-12-18 |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.28.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) **new** | 2026-12-18 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.6.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) **new** | 2026-12-17 |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.82.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0) **new** | 2026-12-16 |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.4`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) **new** | 2026-12-16 |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.52`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) **new** | 2026-12-11 |
-| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.27.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) | 2026-12-09 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 |
 
 ### Local & Open Models
