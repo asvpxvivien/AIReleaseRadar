@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 18 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 19 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -85,12 +85,12 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.4.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) **new** | 2026-12-18 |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.53`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.53) **new** | 2026-12-18 |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.5`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) **new** | 2026-12-18 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.28.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) **new** | 2026-12-18 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.6.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) **new** | 2026-12-17 |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.82.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0) **new** | 2026-12-16 |
-| [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.3.0`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) | 2026-10-02 |
 
 ### Local & Open Models
 
@@ -99,7 +99,7 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](archiv
 | [MLX](https://github.com/ml-explore/mlx) | [`v0.33.0`](https://github.com/ml-explore/mlx/releases/tag/v0.33.0) **new** | 2026-12-18 |
 | [Ollama](https://github.com/ollama/ollama) | [`v0.40.24`](https://github.com/ollama/ollama/releases/tag/v0.40.24) **new** | 2026-12-17 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.2.0`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) **new** | 2026-12-16 |
-| [Transformers](https://github.com/huggingface/transformers) | [`v5.27.1`](https://github.com/huggingface/transformers/releases/tag/v5.27.1) **new** | 2026-12-11 |
+| [Transformers](https://github.com/huggingface/transformers) | [`v5.27.1`](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | 2026-12-11 |
 | [vLLM](https://github.com/vllm-project/vllm) | [`v0.35.0`](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | 2026-12-08 |
 <!-- RELEASES-END -->
 
