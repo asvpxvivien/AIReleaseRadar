@@ -74,7 +74,7 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.79.0`](https://github.com/openai/openai-node/releases/tag/v7.79.0) **new** | 2026-12-18 |
+| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.80.0`](https://github.com/openai/openai-node/releases/tag/v7.80.0) **new** | 2026-12-19 |
 | [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.15`](https://github.com/vercel/ai/releases/tag/ai%407.1.15) **new** | 2026-12-18 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.74.1`](https://github.com/openai/openai-python/releases/tag/v3.74.1) **new** | 2026-12-18 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.12.0`](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) **new** | 2026-12-18 |
@@ -96,8 +96,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Ollama](https://github.com/ollama/ollama) | [`v0.40.25`](https://github.com/ollama/ollama/releases/tag/v0.40.25) **new** | 2026-12-19 |
 | [MLX](https://github.com/ml-explore/mlx) | [`v0.33.0`](https://github.com/ml-explore/mlx/releases/tag/v0.33.0) **new** | 2026-12-18 |
-| [Ollama](https://github.com/ollama/ollama) | [`v0.40.24`](https://github.com/ollama/ollama/releases/tag/v0.40.24) **new** | 2026-12-17 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.2.0`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) **new** | 2026-12-16 |
 | [Transformers](https://github.com/huggingface/transformers) | [`v5.27.1`](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | 2026-12-11 |
 | [vLLM](https://github.com/vllm-project/vllm) | [`v0.35.0`](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | 2026-12-08 |

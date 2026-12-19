@@ -2745,6 +2745,13 @@
   },
   {
     "repo": "ollama/ollama",
+    "tag": "v0.40.25",
+    "version": "v0.40.25",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "published_at": "2026-12-19T09:09:59Z"
+  },
+  {
+    "repo": "ollama/ollama",
     "tag": "v0.40.3",
     "version": "v0.40.3",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.3",
@@ -3407,6 +3414,13 @@
     "version": "v7.79.0",
     "url": "https://github.com/openai/openai-node/releases/tag/v7.79.0",
     "published_at": "2026-12-18T17:14:03Z"
+  },
+  {
+    "repo": "openai/openai-node",
+    "tag": "v7.80.0",
+    "version": "v7.80.0",
+    "url": "https://github.com/openai/openai-node/releases/tag/v7.80.0",
+    "published_at": "2026-12-19T19:55:28Z"
   },
   {
     "repo": "openai/openai-python",
