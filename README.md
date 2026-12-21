@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 19 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 21 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -74,8 +74,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.16`](https://github.com/vercel/ai/releases/tag/ai%407.1.16) **new** | 2026-12-20 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.80.0`](https://github.com/openai/openai-node/releases/tag/v7.80.0) **new** | 2026-12-19 |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.15`](https://github.com/vercel/ai/releases/tag/ai%407.1.15) **new** | 2026-12-18 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.74.1`](https://github.com/openai/openai-python/releases/tag/v3.74.1) **new** | 2026-12-18 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.12.0`](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) **new** | 2026-12-18 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.23.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0) **new** | 2026-12-18 |
