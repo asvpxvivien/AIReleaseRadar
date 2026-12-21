@@ -435,6 +435,13 @@
   },
   {
     "repo": "anthropics/anthropic-sdk-python",
+    "tag": "v2.24.0",
+    "version": "v2.24.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+    "published_at": "2026-12-21T19:31:37Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-python",
     "tag": "v2.3.0",
     "version": "v2.3.0",
     "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.3.0",
@@ -586,6 +593,13 @@
     "version": "v1.23.0",
     "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
     "published_at": "2026-12-18T18:43:18Z"
+  },
+  {
+    "repo": "anthropics/anthropic-sdk-typescript",
+    "tag": "sdk-v1.24.0",
+    "version": "v1.24.0",
+    "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
+    "published_at": "2026-12-21T19:31:46Z"
   },
   {
     "repo": "anthropics/anthropic-sdk-typescript",
@@ -964,6 +978,13 @@
     "version": "v2.1.353",
     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
     "published_at": "2026-12-18T20:34:55Z"
+  },
+  {
+    "repo": "anthropics/claude-code",
+    "tag": "v2.1.354",
+    "version": "v2.1.354",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+    "published_at": "2026-12-21T19:35:06Z"
   },
   {
     "repo": "cline/cline",
@@ -4082,6 +4103,13 @@
   },
   {
     "repo": "vercel/ai",
+    "tag": "ai@5.0.303",
+    "version": "v5.0.303",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.303",
+    "published_at": "2026-12-21T20:42:38Z"
+  },
+  {
+    "repo": "vercel/ai",
     "tag": "ai@6.0.339",
     "version": "v6.0.339",
     "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.339",
@@ -4170,6 +4198,13 @@
     "version": "v6.0.351",
     "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.351",
     "published_at": "2026-12-18T20:57:47Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@6.0.352",
+    "version": "v6.0.352",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.352",
+    "published_at": "2026-12-21T20:39:31Z"
   },
   {
     "repo": "vercel/ai",
@@ -4275,6 +4310,13 @@
     "version": "v7.1.16",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.16",
     "published_at": "2026-12-20T23:38:20Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.1.17",
+    "version": "v7.1.17",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.17",
+    "published_at": "2026-12-21T20:17:59Z"
   },
   {
     "repo": "vercel/ai",
