@@ -74,7 +74,7 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.17`](https://github.com/vercel/ai/releases/tag/ai%407.1.17) **new** | 2026-12-21 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.18`](https://github.com/vercel/ai/releases/tag/ai%407.1.18) **new** | 2026-12-22 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.24.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0) **new** | 2026-12-21 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.24.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0) **new** | 2026-12-21 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.80.0`](https://github.com/openai/openai-node/releases/tag/v7.80.0) **new** | 2026-12-19 |
