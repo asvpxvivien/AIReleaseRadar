@@ -63,7 +63,7 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.355`](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) **new** | 2026-12-22 |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.356`](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) **new** | 2026-12-22 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.179.0`](https://github.com/openai/codex/releases/tag/rust-v0.179.0) **new** | 2026-12-17 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.74.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) **new** | 2026-12-17 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.30`](https://github.com/cline/cline/releases/tag/v4.1.30) **new** | 2026-12-16 |
@@ -75,8 +75,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](archiv
 | Project | Version | Released |
 | --- | --- | --- |
 | [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.18`](https://github.com/vercel/ai/releases/tag/ai%407.1.18) **new** | 2026-12-22 |
-| [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.24.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0) **new** | 2026-12-21 |
-| [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.24.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0) **new** | 2026-12-21 |
+| [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.25.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0) **new** | 2026-12-22 |
+| [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.25.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0) **new** | 2026-12-22 |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.80.0`](https://github.com/openai/openai-node/releases/tag/v7.80.0) **new** | 2026-12-19 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.74.1`](https://github.com/openai/openai-python/releases/tag/v3.74.1) **new** | 2026-12-18 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.12.0`](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) **new** | 2026-12-18 |
@@ -85,11 +85,11 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.6`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.6) **new** | 2026-12-22 |
 | [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) | [`v2.4.1`](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) **new** | 2026-12-21 |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | [`v0.29.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0) **new** | 2026-12-21 |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | [`v2.83.0`](https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0) **new** | 2026-12-19 |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | [`v1.15.54`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54) **new** | 2026-12-19 |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | [`v1.3.5`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) **new** | 2026-12-18 |
 | [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) | [`v2.6.0`](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) **new** | 2026-12-17 |
 
 ### Local & Open Models
