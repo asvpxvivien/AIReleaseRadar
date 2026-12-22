@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 21 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 22 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -63,7 +63,7 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.354`](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) **new** | 2026-12-21 |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.355`](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) **new** | 2026-12-22 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.179.0`](https://github.com/openai/codex/releases/tag/rust-v0.179.0) **new** | 2026-12-17 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.74.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) **new** | 2026-12-17 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.30`](https://github.com/cline/cline/releases/tag/v4.1.30) **new** | 2026-12-16 |
