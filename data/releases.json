@@ -1015,6 +1015,13 @@
     "published_at": "2026-12-22T18:45:18Z"
   },
   {
+    "repo": "anthropics/claude-code",
+    "tag": "v2.1.357",
+    "version": "v2.1.357",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+    "published_at": "2026-12-23T03:05:04Z"
+  },
+  {
     "repo": "cline/cline",
     "tag": "v4.1.23",
     "version": "v4.1.23",
@@ -2968,6 +2975,13 @@
     "published_at": "2026-12-17T22:51:58Z"
   },
   {
+    "repo": "openai/codex",
+    "tag": "rust-v0.180.0",
+    "version": "v0.180.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+    "published_at": "2026-12-23T01:47:07Z"
+  },
+  {
     "repo": "openai/openai-agents-python",
     "tag": "v0.17.5",
     "version": "v0.17.5",
@@ -3514,6 +3528,13 @@
     "published_at": "2026-12-23T00:36:56Z"
   },
   {
+    "repo": "openai/openai-node",
+    "tag": "v7.82.1",
+    "version": "v7.82.1",
+    "url": "https://github.com/openai/openai-node/releases/tag/v7.82.1",
+    "published_at": "2026-12-23T02:50:24Z"
+  },
+  {
     "repo": "openai/openai-python",
     "tag": "v3.35.0",
     "version": "v3.35.0",
@@ -3862,6 +3883,13 @@
     "version": "v3.76.0",
     "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
     "published_at": "2026-12-23T00:37:11Z"
+  },
+  {
+    "repo": "openai/openai-python",
+    "tag": "v3.76.1",
+    "version": "v3.76.1",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+    "published_at": "2026-12-23T03:12:19Z"
   },
   {
     "repo": "pydantic/pydantic-ai",

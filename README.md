@@ -63,8 +63,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.356`](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) **new** | 2026-12-22 |
-| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.179.0`](https://github.com/openai/codex/releases/tag/rust-v0.179.0) **new** | 2026-12-17 |
+| [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.357`](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) **new** | 2026-12-23 |
+| [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.180.0`](https://github.com/openai/codex/releases/tag/rust-v0.180.0) **new** | 2026-12-23 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.74.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) **new** | 2026-12-17 |
 | [Cline](https://github.com/cline/cline) | [`v4.1.30`](https://github.com/cline/cline/releases/tag/v4.1.30) **new** | 2026-12-16 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
@@ -74,8 +74,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](archiv
 
 | Project | Version | Released |
 | --- | --- | --- |
-| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.82.0`](https://github.com/openai/openai-node/releases/tag/v7.82.0) **new** | 2026-12-23 |
-| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.76.0`](https://github.com/openai/openai-python/releases/tag/v3.76.0) **new** | 2026-12-23 |
+| [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.82.1`](https://github.com/openai/openai-node/releases/tag/v7.82.1) **new** | 2026-12-23 |
+| [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.76.1`](https://github.com/openai/openai-python/releases/tag/v3.76.1) **new** | 2026-12-23 |
 | [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.18`](https://github.com/vercel/ai/releases/tag/ai%407.1.18) **new** | 2026-12-22 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.25.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0) **new** | 2026-12-22 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.25.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0) **new** | 2026-12-22 |
