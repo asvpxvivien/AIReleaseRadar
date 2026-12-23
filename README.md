@@ -75,8 +75,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](archiv
 | Project | Version | Released |
 | --- | --- | --- |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.82.1`](https://github.com/openai/openai-node/releases/tag/v7.82.1) **new** | 2026-12-23 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.19`](https://github.com/vercel/ai/releases/tag/ai%407.1.19) **new** | 2026-12-23 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.76.1`](https://github.com/openai/openai-python/releases/tag/v3.76.1) **new** | 2026-12-23 |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.18`](https://github.com/vercel/ai/releases/tag/ai%407.1.18) **new** | 2026-12-22 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.25.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0) **new** | 2026-12-22 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.25.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0) **new** | 2026-12-22 |
 | [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.12.0`](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) **new** | 2026-12-18 |

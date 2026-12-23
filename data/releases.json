@@ -4432,6 +4432,13 @@
   },
   {
     "repo": "vercel/ai",
+    "tag": "ai@7.1.19",
+    "version": "v7.1.19",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.19",
+    "published_at": "2026-12-23T19:42:32Z"
+  },
+  {
+    "repo": "vercel/ai",
     "tag": "ai@7.1.2",
     "version": "v7.1.2",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.2",
