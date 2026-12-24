@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 23 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 24 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -66,7 +66,7 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](archiv
 | [Claude Code](https://github.com/anthropics/claude-code) | [`v2.1.357`](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) **new** | 2026-12-23 |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | [`v0.180.0`](https://github.com/openai/codex/releases/tag/rust-v0.180.0) **new** | 2026-12-23 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | [`v0.74.1`](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) **new** | 2026-12-17 |
-| [Cline](https://github.com/cline/cline) | [`v4.1.30`](https://github.com/cline/cline/releases/tag/v4.1.30) **new** | 2026-12-16 |
+| [Cline](https://github.com/cline/cline) | [`v4.1.30`](https://github.com/cline/cline/releases/tag/v4.1.30) | 2026-12-16 |
 | [Continue (VS Code)](https://github.com/continuedev/continue) | [`v2.0.0-vscode`](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 2026-06-19 |
 | [Aider](https://github.com/Aider-AI/aider) | [`v0.86.0`](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) | 2025-08-09 |
 
@@ -75,7 +75,7 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](archiv
 | Project | Version | Released |
 | --- | --- | --- |
 | [OpenAI Node SDK](https://github.com/openai/openai-node) | [`v7.82.1`](https://github.com/openai/openai-node/releases/tag/v7.82.1) **new** | 2026-12-23 |
-| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.19`](https://github.com/vercel/ai/releases/tag/ai%407.1.19) **new** | 2026-12-23 |
+| [Vercel AI SDK](https://github.com/vercel/ai) | [`v7.1.20`](https://github.com/vercel/ai/releases/tag/ai%407.1.20) **new** | 2026-12-23 |
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.76.1`](https://github.com/openai/openai-python/releases/tag/v3.76.1) **new** | 2026-12-23 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.25.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0) **new** | 2026-12-22 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.25.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0) **new** | 2026-12-22 |
@@ -98,7 +98,7 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](archiv
 | --- | --- | --- |
 | [Ollama](https://github.com/ollama/ollama) | [`v0.40.25`](https://github.com/ollama/ollama/releases/tag/v0.40.25) **new** | 2026-12-19 |
 | [MLX](https://github.com/ml-explore/mlx) | [`v0.33.0`](https://github.com/ml-explore/mlx/releases/tag/v0.33.0) **new** | 2026-12-18 |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.2.0`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) **new** | 2026-12-16 |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.2.0`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) | 2026-12-16 |
 | [Transformers](https://github.com/huggingface/transformers) | [`v5.27.1`](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | 2026-12-11 |
 | [vLLM](https://github.com/vllm-project/vllm) | [`v0.35.0`](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | 2026-12-08 |
 <!-- RELEASES-END -->
