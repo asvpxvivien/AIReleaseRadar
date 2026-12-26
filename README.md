@@ -55,7 +55,7 @@ The goal is simple: **know what shipped this week in one glance, then jump strai
 The latest version of each tracked project, refreshed automatically.
 
 <!-- RELEASES-START -->
-_Last automatic update: 25 December 2026 · [Browse the full archive →](archive/README.md)_
+_Last automatic update: 26 December 2026 · [Browse the full archive →](archive/README.md)_
 
 **new** = released in the last 7 days.
 
@@ -79,7 +79,7 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](archiv
 | [OpenAI Python SDK](https://github.com/openai/openai-python) | [`v3.76.1`](https://github.com/openai/openai-python/releases/tag/v3.76.1) **new** | 2026-12-23 |
 | [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) | [`v2.25.0`](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0) **new** | 2026-12-22 |
 | [Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript) | [`v1.25.0`](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0) **new** | 2026-12-22 |
-| [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.12.0`](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) **new** | 2026-12-18 |
+| [Google Gen AI Python SDK](https://github.com/googleapis/python-genai) | [`v3.12.0`](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) | 2026-12-18 |
 
 ### Agents & MCP
 
@@ -98,7 +98,7 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](archiv
 | --- | --- | --- |
 | [vLLM](https://github.com/vllm-project/vllm) | [`v0.36.0`](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) **new** | 2026-12-25 |
 | [Ollama](https://github.com/ollama/ollama) | [`v0.40.26`](https://github.com/ollama/ollama/releases/tag/v0.40.26) **new** | 2026-12-24 |
-| [MLX](https://github.com/ml-explore/mlx) | [`v0.33.0`](https://github.com/ml-explore/mlx/releases/tag/v0.33.0) **new** | 2026-12-18 |
+| [MLX](https://github.com/ml-explore/mlx) | [`v0.33.0`](https://github.com/ml-explore/mlx/releases/tag/v0.33.0) | 2026-12-18 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | [`v1.2.0`](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) | 2026-12-16 |
 | [Transformers](https://github.com/huggingface/transformers) | [`v5.27.1`](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | 2026-12-11 |
 <!-- RELEASES-END -->
