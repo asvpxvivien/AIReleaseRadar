@@ -1428,6 +1428,13 @@
     "published_at": "2026-12-19T01:12:48Z"
   },
   {
+    "repo": "crewAIInc/crewAI",
+    "tag": "1.15.55",
+    "version": "v1.15.55",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+    "published_at": "2026-12-26T22:01:52Z"
+  },
+  {
     "repo": "ggml-org/llama.cpp",
     "tag": "v1.1.0",
     "version": "v1.1.0",
@@ -4478,6 +4485,13 @@
     "version": "v7.1.20",
     "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.20",
     "published_at": "2026-12-23T22:08:43Z"
+  },
+  {
+    "repo": "vercel/ai",
+    "tag": "ai@7.1.21",
+    "version": "v7.1.21",
+    "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.21",
+    "published_at": "2026-12-27T00:16:50Z"
   },
   {
     "repo": "vercel/ai",
