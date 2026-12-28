@@ -4186,6 +4186,13 @@
     "published_at": "2026-12-22T23:46:34Z"
   },
   {
+    "repo": "pydantic/pydantic-ai",
+    "tag": "v2.85.0",
+    "version": "v2.85.0",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+    "published_at": "2026-12-28T17:07:56Z"
+  },
+  {
     "repo": "vercel/ai",
     "tag": "ai@5.0.295",
     "version": "v5.0.295",
